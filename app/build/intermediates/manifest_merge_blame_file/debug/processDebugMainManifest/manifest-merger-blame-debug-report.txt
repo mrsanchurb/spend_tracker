@@ -1,0 +1,182 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.spendtracker"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="37" />
+10
+11    <permission
+11-->[androidx.core:core:1.18.0] /Users/marco/.gradle/caches/9.1.0/transforms/723a87b5ef049cc5fb94c31681f5b971/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+12        android:name="com.spendtracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.18.0] /Users/marco/.gradle/caches/9.1.0/transforms/723a87b5ef049cc5fb94c31681f5b971/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.18.0] /Users/marco/.gradle/caches/9.1.0/transforms/723a87b5ef049cc5fb94c31681f5b971/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.spendtracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.18.0] /Users/marco/.gradle/caches/9.1.0/transforms/723a87b5ef049cc5fb94c31681f5b971/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.18.0] /Users/marco/.gradle/caches/9.1.0/transforms/723a87b5ef049cc5fb94c31681f5b971/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:4:5-30:19
+18        android:allowBackup="true"
+18-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.18.0] /Users/marco/.gradle/caches/9.1.0/transforms/723a87b5ef049cc5fb94c31681f5b971/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:icon="@mipmap/ic_launcher"
+22-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:6:9-43
+23        android:label="@string/app_name"
+23-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:7:9-41
+24        android:roundIcon="@mipmap/ic_launcher_round"
+24-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:8:9-54
+25        android:supportsRtl="true"
+25-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:9:9-35
+26        android:theme="@style/Theme.ExpenseLogger"
+26-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:11:9-51
+27        android:windowSoftInputMode="adjustResize" >
+27-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:10:9-51
+28        <activity
+28-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:12:9-19:20
+29            android:name="com.spendtracker.MainActivity"
+29-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:13:13-41
+30            android:exported="true" >
+30-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:14:13-36
+31            <intent-filter>
+31-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:15:13-18:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:16:17-69
+32-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:16:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:17:17-77
+34-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:17:27-74
+35            </intent-filter>
+36        </activity>
+37
+38        <provider
+39            android:name="androidx.core.content.FileProvider"
+39-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:22:13-62
+40            android:authorities="com.spendtracker.fileprovider"
+40-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:23:13-64
+41            android:exported="false"
+41-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:24:13-37
+42            android:grantUriPermissions="true" >
+42-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:25:13-47
+43            <meta-data
+43-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:26:13-28:54
+44                android:name="android.support.FILE_PROVIDER_PATHS"
+44-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:27:17-67
+45                android:resource="@xml/file_paths" />
+45-->/Users/marco/spend_tracker/app/src/main/AndroidManifest.xml:28:17-51
+46        </provider>
+47
+48        <activity
+48-->[androidx.compose.ui:ui-tooling-android:1.10.6] /Users/marco/.gradle/caches/9.1.0/transforms/1dd64fe94304885e845cc9c5efe939a9/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+49            android:name="androidx.compose.ui.tooling.PreviewActivity"
+49-->[androidx.compose.ui:ui-tooling-android:1.10.6] /Users/marco/.gradle/caches/9.1.0/transforms/1dd64fe94304885e845cc9c5efe939a9/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+50            android:exported="true" />
+50-->[androidx.compose.ui:ui-tooling-android:1.10.6] /Users/marco/.gradle/caches/9.1.0/transforms/1dd64fe94304885e845cc9c5efe939a9/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+51
+52        <uses-library
+52-->[androidx.window:window:1.5.0] /Users/marco/.gradle/caches/9.1.0/transforms/c20394cdbfa4286d47f9607a8b0d46c2/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+53            android:name="androidx.window.extensions"
+53-->[androidx.window:window:1.5.0] /Users/marco/.gradle/caches/9.1.0/transforms/c20394cdbfa4286d47f9607a8b0d46c2/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+54            android:required="false" />
+54-->[androidx.window:window:1.5.0] /Users/marco/.gradle/caches/9.1.0/transforms/c20394cdbfa4286d47f9607a8b0d46c2/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+55        <uses-library
+55-->[androidx.window:window:1.5.0] /Users/marco/.gradle/caches/9.1.0/transforms/c20394cdbfa4286d47f9607a8b0d46c2/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+56            android:name="androidx.window.sidecar"
+56-->[androidx.window:window:1.5.0] /Users/marco/.gradle/caches/9.1.0/transforms/c20394cdbfa4286d47f9607a8b0d46c2/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+57            android:required="false" />
+57-->[androidx.window:window:1.5.0] /Users/marco/.gradle/caches/9.1.0/transforms/c20394cdbfa4286d47f9607a8b0d46c2/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+58
+59        <provider
+59-->[androidx.emoji2:emoji2:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/5b73dd3c778d35c8d8e94d52e45d6287/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+60            android:name="androidx.startup.InitializationProvider"
+60-->[androidx.emoji2:emoji2:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/5b73dd3c778d35c8d8e94d52e45d6287/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+61            android:authorities="com.spendtracker.androidx-startup"
+61-->[androidx.emoji2:emoji2:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/5b73dd3c778d35c8d8e94d52e45d6287/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+62            android:exported="false" >
+62-->[androidx.emoji2:emoji2:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/5b73dd3c778d35c8d8e94d52e45d6287/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+63            <meta-data
+63-->[androidx.emoji2:emoji2:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/5b73dd3c778d35c8d8e94d52e45d6287/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+64-->[androidx.emoji2:emoji2:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/5b73dd3c778d35c8d8e94d52e45d6287/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+65                android:value="androidx.startup" />
+65-->[androidx.emoji2:emoji2:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/5b73dd3c778d35c8d8e94d52e45d6287/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+66            <meta-data
+66-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/marco/.gradle/caches/9.1.0/transforms/57ce5854efa146d72a7715017658ce48/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+67-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/marco/.gradle/caches/9.1.0/transforms/57ce5854efa146d72a7715017658ce48/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+68                android:value="androidx.startup" />
+68-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/marco/.gradle/caches/9.1.0/transforms/57ce5854efa146d72a7715017658ce48/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+69            <meta-data
+69-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+70-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+71                android:value="androidx.startup" />
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+72        </provider>
+73
+74        <activity
+74-->[androidx.compose.ui:ui-test-manifest:1.10.6] /Users/marco/.gradle/caches/9.1.0/transforms/83c86303c879efdb77efa2ff3863e954/transformed/ui-test-manifest-1.10.6/AndroidManifest.xml:23:9-26:79
+75            android:name="androidx.activity.ComponentActivity"
+75-->[androidx.compose.ui:ui-test-manifest:1.10.6] /Users/marco/.gradle/caches/9.1.0/transforms/83c86303c879efdb77efa2ff3863e954/transformed/ui-test-manifest-1.10.6/AndroidManifest.xml:24:13-63
+76            android:exported="true"
+76-->[androidx.compose.ui:ui-test-manifest:1.10.6] /Users/marco/.gradle/caches/9.1.0/transforms/83c86303c879efdb77efa2ff3863e954/transformed/ui-test-manifest-1.10.6/AndroidManifest.xml:25:13-36
+77            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+77-->[androidx.compose.ui:ui-test-manifest:1.10.6] /Users/marco/.gradle/caches/9.1.0/transforms/83c86303c879efdb77efa2ff3863e954/transformed/ui-test-manifest-1.10.6/AndroidManifest.xml:26:13-76
+78
+79        <service
+79-->[androidx.room:room-runtime-android:2.8.5] /Users/marco/.gradle/caches/9.1.0/transforms/471198f36290e45083c1e45bb9cf699b/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+80            android:name="androidx.room.MultiInstanceInvalidationService"
+80-->[androidx.room:room-runtime-android:2.8.5] /Users/marco/.gradle/caches/9.1.0/transforms/471198f36290e45083c1e45bb9cf699b/transformed/room-runtime/AndroidManifest.xml:25:13-74
+81            android:directBootAware="true"
+81-->[androidx.room:room-runtime-android:2.8.5] /Users/marco/.gradle/caches/9.1.0/transforms/471198f36290e45083c1e45bb9cf699b/transformed/room-runtime/AndroidManifest.xml:26:13-43
+82            android:exported="false" />
+82-->[androidx.room:room-runtime-android:2.8.5] /Users/marco/.gradle/caches/9.1.0/transforms/471198f36290e45083c1e45bb9cf699b/transformed/room-runtime/AndroidManifest.xml:27:13-37
+83
+84        <receiver
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+85            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+86            android:directBootAware="false"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+87            android:enabled="true"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+88            android:exported="true"
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+89            android:permission="android.permission.DUMP" >
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+91                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+94                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+97                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+100                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/marco/.gradle/caches/9.1.0/transforms/9296b02a4f49bef002c2662e50338350/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+101            </intent-filter>
+102        </receiver>
+103    </application>
+104
+105</manifest>
